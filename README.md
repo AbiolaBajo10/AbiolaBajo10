@@ -33,11 +33,11 @@ Beyond my own projects, I teach, mentor, and speak about analytics. I've trained
 
 ## Teaching and Community
 
-I've facilitated data analytics training for 500+ learners worldwide. I share practical analytics lessons and project write-ups on [LinkedIn][(https://www.linkedin.com/in/abiola-ogunbajo/)].
+I've facilitated data analytics training for 500+ learners worldwide. I share practical analytics lessons and project write-ups on [LinkedIn][[https://www.linkedin.com/in/abiola-ogunbajo/]].
 
 ## Let's Connect
 
-- LinkedIn: [[your-linkedin-link](https://www.linkedin.com/in/abiola-ogunbajo/)]
+- LinkedIn: [[https://www.linkedin.com/in/abiola-ogunbajo/]]
 - Email: biolabajo@gmail.com
 
 I'm always interested in talking with people and organisations doing interesting work with data.
