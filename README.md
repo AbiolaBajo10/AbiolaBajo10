@@ -1,7 +1,6 @@
 # Hi, I'm Abiola 👋
 
 **Data Analyst | Analytics Engineer**
-Lagos, Nigeria
 
 I build reliable data models and BI dashboards that help teams make better decisions. I work across analytics, business intelligence, and analytics engineering, turning complex information into insights people can act on.
 
@@ -17,8 +16,8 @@ Beyond my own projects, I teach, mentor, and speak about analytics. I've trained
 
 | Area | Stack |
 |---|---|
-| Analysis and BI | SQL, Python, Power BI, Excel, Tableau |
-| Analytics engineering | Snowflake, BigQuery, Databricks, dbt, Airflow |
+| Analysis and BI | SQL, Python, Power BI, Excel |
+| Analytics engineering | Snowflake, Databricks, dbt, Airflow |
 | Cloud and automation | AWS, Power Automate |
 
 ## Featured Projects
@@ -34,7 +33,7 @@ Beyond my own projects, I teach, mentor, and speak about analytics. I've trained
 
 ## Teaching and Community
 
-I've facilitated data analytics training for 500+ learners worldwide. I share practical analytics lessons and project write-ups on [LinkedIn]([your-linkedin-link](https://www.linkedin.com/in/abiola-ogunbajo/)).
+I've facilitated data analytics training for 500+ learners worldwide. I share practical analytics lessons and project write-ups on [LinkedIn][(https://www.linkedin.com/in/abiola-ogunbajo/)].
 
 ## Let's Connect
 
