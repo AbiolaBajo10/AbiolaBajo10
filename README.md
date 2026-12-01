@@ -1,5 +1,4 @@
-# Hi, I'm Abiola 👋
-*Pronounced ah-bee-OH-lah*
+# Hi, I'm Abiola 👋 *Pronounced ah-bee-OH-lah*
 
 **Data Analyst | Analytics Engineer**
 
